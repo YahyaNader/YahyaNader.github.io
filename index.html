@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YahiaNaderMahmoud — Windows Optimization Developer</title>
+  <meta name="description" content="يحيى نادر محمود — مطور أدوات تحسين أداء Windows والألعاب. Windows 10/11 Optimization, FPS, Input Lag, Registry Engineering, GameLoop وPUBG Mobile.">
+  <meta name="author" content="Yahia Nader Mahmoud">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#05070d">
+  <link rel="canonical" href="https://yahyanader.github.io/">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="YahiaNaderMahmoud">
+  <meta property="og:title" content="YahiaNaderMahmoud — Windows Optimization Developer">
+  <meta property="og:description" content="أدوات وتعديلات احترافية لرفع أداء Windows والألعاب وتقليل Input Lag وStuttering.">
+  <meta property="og:url" content="https://yahyanader.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="YahiaNaderMahmoud — Windows Optimization Developer">
+  <meta name="twitter:description" content="Windows Optimization, Gaming Performance, Registry Engineering.">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Yahia Nader Mahmoud","alternateName":"YahiaNaderMahmoud","url":"https://yahyanader.github.io/","jobTitle":"Windows Optimization Developer","sameAs":["https://www.youtube.com/@yahianadermahmoudtech","https://discord.gg/N3UdcMkabB","https://inquisitive-mochi-11cd99.netlify.app/"]}
+  </script>
+  <style>
+    :root{color-scheme:dark;--bg:#05070d;--bg2:#090e1a;--card:rgba(255,255,255,.045);--card2:rgba(255,255,255,.07);--text:#f5f7ff;--muted:#aab7cf;--accent:#22d3ee;--accent2:#ef4444;--border:rgba(34,211,238,.28);--shadow:0 24px 70px rgba(0,0,0,.42)}
+    html[data-theme=matrix]{--accent:#22c55e;--accent2:#16a34a;--border:rgba(34,197,94,.34)}
+    html[data-theme=gold]{--accent:#facc15;--accent2:#f59e0b;--border:rgba(250,204,21,.34)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0,rgba(239,68,68,.18),transparent 34rem),radial-gradient(circle at 10% 25%,rgba(34,211,238,.16),transparent 36rem),linear-gradient(180deg,var(--bg),var(--bg2) 55%,var(--bg));color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}button,input{font:inherit}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+    .wrap{width:min(1180px,calc(100% - 2rem));margin-inline:auto}
+    header{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);background:rgba(5,7,13,.78);border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:flex;align-items:center;gap:.8rem;font-weight:900;letter-spacing:.04em}.logo{width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--border);border-radius:15px;background:linear-gradient(145deg,rgba(34,211,238,.22),rgba(239,68,68,.18));box-shadow:0 0 24px rgba(34,211,238,.18)}
+    .links{display:flex;align-items:center;gap:1.1rem;color:var(--muted);font-weight:700}.links a:hover{color:var(--text)}
+    .icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--card);color:var(--text);cursor:pointer}
+    .hero{padding:clamp(4rem,9vw,7.5rem) 0 4rem}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+    .eyebrow{color:var(--accent);font:800 .82rem/1.4 ui-monospace,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase}
+    h1{font-size:clamp(2.7rem,7vw,5.8rem);line-height:1.05;margin:.7rem 0 1rem;letter-spacing:-.04em}h1 span{background:linear-gradient(90deg,var(--accent),#fff,var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{color:var(--muted);font-size:clamp(1.05rem,2.4vw,1.28rem);max-width:720px}.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.8rem 1.35rem;border-radius:999px;border:1px solid var(--border);background:var(--card);font-weight:900;transition:.2s}.btn:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 12px 34px rgba(34,211,238,.16)}.btn.primary{background:linear-gradient(135deg,var(--accent2),var(--accent));border-color:transparent;color:#fff}
+    .panel{border:1px solid var(--border);border-radius:28px;background:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.025));box-shadow:var(--shadow);padding:clamp(1.4rem,4vw,2.2rem)}
+    .terminal{direction:ltr;text-align:left;font-family:ui-monospace,Consolas,monospace}.terminal .bar{display:flex;gap:.45rem;margin-bottom:1.2rem}.dot{width:11px;height:11px;border-radius:50%;background:#ef4444}.dot:nth-child(2){background:#facc15}.dot:nth-child(3){background:#22c55e}
+    .clock{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:900;line-height:1}.muted{color:var(--muted)}.status{display:inline-block;margin-top:1rem;border:1px solid var(--border);border-radius:999px;padding:.45rem .8rem;color:var(--accent);font:700 .82rem ui-monospace,Consolas,monospace}
+    section{padding:clamp(3.5rem,7vw,6rem) 0}.section-head{max-width:760px;margin-bottom:2rem}h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;margin:.4rem 0 .8rem}.section-head p{color:var(--muted);font-size:1.08rem}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.grid.two{grid-template-columns:repeat(2,1fr)}.card{border:1px solid rgba(255,255,255,.1);border-radius:22px;background:var(--card);padding:1.45rem;transition:.2s}.card:hover{transform:translateY(-4px);border-color:var(--border);background:var(--card2)}.card h3{margin:.2rem 0 .55rem;font-size:1.22rem}.card p{color:var(--muted);margin:0}.tag{display:inline-block;color:var(--accent);font:800 .75rem ui-monospace,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase}
+    .chips{display:flex;flex-wrap:wrap;gap:.6rem}.chip{border:1px solid rgba(255,255,255,.13);background:var(--card);border-radius:999px;padding:.55rem .85rem;font-weight:800;color:var(--muted)}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.num{font:900 2rem ui-monospace,Consolas,monospace;color:var(--accent)}
+    details{border:1px solid rgba(255,255,255,.1);border-radius:18px;background:var(--card);padding:1.1rem 1.25rem;margin-bottom:.8rem}summary{cursor:pointer;font-weight:900}details p{color:var(--muted)}
+    .cta{text-align:center}.cta p{color:var(--muted);max-width:700px;margin-inline:auto}.actions.center{justify-content:center}
+    footer{border-top:1px solid rgba(255,255,255,.08);padding:2rem 0;color:var(--muted)}.foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    .toast{position:fixed;z-index:50;left:50%;bottom:1rem;transform:translate(-50%,1rem);opacity:0;pointer-events:none;background:#0b1120;border:1px solid var(--border);border-radius:999px;padding:.7rem 1rem;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:900px){.hero-grid,.grid,.grid.two,.steps{grid-template-columns:1fr}.links a:not(.keep){display:none}.nav{min-height:64px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="YahiaNaderMahmoud home"><span class="logo">YN</span><span>YahiaNaderMahmoud</span></a>
+    <nav class="links" aria-label="التنقل الرئيسي">
+      <a href="#about">عني</a><a href="#services">الخدمات</a><a href="#projects">المشاريع</a><a href="#method">المنهجية</a><a href="#faq">الأسئلة</a>
+      <a class="keep" href="https://discord.gg/N3UdcMkabB" target="_blank" rel="noopener noreferrer">Discord</a>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="تغيير ألوان الموقع">◐</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Windows Optimization Developer</p>
+        <h1>أداء أعلى.<br><span>استقرار حقيقي.</span></h1>
+        <p class="lead">أنا <strong>يحيى نادر محمود — YahiaNaderMahmoud</strong>. أطوّر أدوات وتعديلات احترافية لتحسين أداء Windows 10 وWindows 11 والألعاب، وتقليل Input Lag وStuttering، وتحسين استهلاك RAM وCPU وإدارة Services.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">استكشف المشاريع</a>
+          <a class="btn" href="https://www.youtube.com/@yahianadermahmoudtech" target="_blank" rel="noopener noreferrer">قناة YouTube</a>
+          <a class="btn" href="https://discord.gg/N3UdcMkabB" target="_blank" rel="noopener noreferrer">انضم إلى Discord</a>
+        </div>
+      </div>
+      <aside class="panel terminal" aria-label="SYSTEM OS status">
+        <div class="bar" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <p class="eyebrow">SYSTEM OS // ONLINE</p>
+        <div class="clock" id="clock">--:--:--</div>
+        <p class="muted" id="date">Loading date…</p>
+        <span class="status" id="status">[SYS]: PERFORMANCE_MODE</span>
+        <p class="muted" style="margin-top:1.4rem">&gt; FPS Optimization<br>&gt; Registry Engineering<br>&gt; Gaming Performance<br>&gt; System Stability</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">About</p><h2>مش مجرد Tweaks جاهزة</h2><p>أبني الأدوات والتعديلات بنفسي، وأختبر الفكرة من زاوية الأداء والاستقرار وقابلية الرجوع، عشان التحسين يكون له معنى فعلي مش مجرد أرقام شكلية.</p></div>
+      <div class="grid">
+        <article class="card"><span class="tag">Performance</span><h3>تحسين أداء Windows</h3><p>ضبط النظام والخدمات والعمليات لتقليل الحمل غير الضروري وتحسين الاستجابة.</p></article>
+        <article class="card"><span class="tag">Gaming</span><h3>تجربة لعب أنعم</h3><p>التركيز على FPS وFrame Time وتقليل Input Lag وStuttering، بما فيها بيئات GameLoop وPUBG Mobile.</p></article>
+        <article class="card"><span class="tag">Engineering</span><h3>هندسة Registry</h3><p>تعديلات مدروسة في Windows Registry وإعدادات النظام، مع فهم تأثير كل تغيير قبل تطبيقه.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Expertise</p><h2>مجالات الشغل</h2><p>من تحسين نسخة Windows نفسها، لحد بناء أدوات Desktop بواجهات احترافية وسكربتات صيانة عملية.</p></div>
+      <div class="grid">
+        <article class="card"><h3>Windows 10 / 11 Optimization</h3><p>تحسين الأداء العام، الإقلاع، الاستجابة، واستهلاك الموارد.</p></article>
+        <article class="card"><h3>Custom Windows Builds</h3><p>تعديل نسخ Windows باستخدام NTLite لبناء تجربة أخف وأكثر تركيزًا على الأداء.</p></article>
+        <article class="card"><h3>Desktop Tools</h3><p>تطوير تطبيقات وأدوات باستخدام Python وPySide6 وC# وPowerShell.</p></article>
+        <article class="card"><h3>RAM / CPU / Services</h3><p>إدارة الخدمات والعمليات وتقليل الاستهلاك من غير كسر وظائف النظام الأساسية.</p></article>
+        <article class="card"><h3>GameLoop & PUBG Mobile</h3><p>ضبط الإعدادات والبيئة لتحسين السلاسة والاستجابة داخل اللعب.</p></article>
+        <article class="card"><h3>Technical Content</h3><p>شروحات متقدمة في تحسين الأجهزة وتعديل النظام على YouTube.</p></article>
+      </div>
+      <div class="chips" style="margin-top:1.5rem" aria-label="المهارات والأدوات">
+        <span class="chip">Python</span><span class="chip">PowerShell</span><span class="chip">C#</span><span class="chip">PySide6</span><span class="chip">NTLite</span><span class="chip">Windows Registry</span><span class="chip">FPS Optimization</span><span class="chip">Input Lag</span><span class="chip">Cybersecurity</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Projects</p><h2>مشاريع وأدوات YahiaNaderMahmoud</h2><p>مجموعة أدوات ونسخ معدّلة بتركز على الأداء، التحكم، والاستقرار.</p></div>
+      <div class="grid">
+        <article class="card" style="grid-column:1/-1"><span class="tag">أداتي</span><h3>GameLoop Control Center</h3><p>عملت الأداة دي عشان تتحكم في إعدادات GameLoop كله من مكان واحد، وتظبط Memory والـ Processor والموديل وPUBG Mobile على مزاجك من غير لف كتير.</p><div class="chips" style="margin-top:1rem"><span class="chip">Memory بالـ GB</span><span class="chip">Processor براحتك</span><span class="chip">موديلات جاهزة</span><span class="chip">PUBG لحد 120 FPS</span></div><p style="margin-top:1rem"><a href="https://yahyanader.github.io/gameloop-control-center-site/" target="_blank" rel="noopener" style="color:var(--accent);font-weight:800;text-decoration:none">افتح صفحة الأداة وحمّلها من هنا ←</a></p></article>
+        <article class="card"><span class="tag">Optimizer</span><h3>Yahia Ultimate Windows Optimizer</h3><p>أداة شاملة لتحسين أداء Windows وضبط إعدادات النظام.</p></article>
+        <article class="card"><span class="tag">Performance Suite</span><h3>YAHIA7X Ultimate Performance Suite</h3><p>حزمة أداء متقدمة لتجميع أهم تحسينات النظام والألعاب.</p></article>
+        <article class="card"><span class="tag">Custom OS</span><h3>YahiaGamingOS Xlite11 25H2</h3><p>نسخة Windows معدّلة موجهة للألعاب والأداء العالي.</p></article>
+        <article class="card"><span class="tag">Security</span><h3>Yahia OS Shield</h3><p>مشروع يركز على حماية النظام وضبط إعداداته الأمنية.</p></article>
+        <article class="card"><span class="tag">Optimizer</span><h3>NR Optimization Tool</h3><p>أداة تحسين عملية لإعدادات الأداء والاستجابة.</p></article>
+        <article class="card"><span class="tag">Network</span><h3>WinNet Optimizer</h3><p>تحسين إعدادات الشبكة وتجربة الاتصال داخل Windows.</p></article>
+        <article class="card"><span class="tag">Optimizer</span><h3>DARKER OPTIMIZE</h3><p>أداة تحسين بهوية داكنة وتجربة استخدام مباشرة.</p></article>
+        <article class="card"><span class="tag">Tooling</span><h3>MATREX</h3><p>مشروع أدوات ضمن منظومة YahiaNaderMahmoud لتحسين النظام.</p></article>
+        <article class="card"><span class="tag">Content</span><h3>تعليم الكمبيوتر مع يحيي نادر محمود</h3><p>قناة تقنية لشروحات تحسين الأداء وتعديل Windows والألعاب.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Method</p><h2>إزاي بشتغل؟</h2><p>أي تحسين لازم يعدي على قياس وفهم وتجربة، مش نسخ إعدادات من الإنترنت وخلاص.</p></div>
+      <div class="steps">
+        <article class="card"><div class="num">01</div><h3>قياس</h3><p>تحديد المشكلة وقياس الأداء قبل أي تعديل.</p></article>
+        <article class="card"><div class="num">02</div><h3>فهم</h3><p>معرفة سبب المشكلة وتأثير كل إعداد على النظام.</p></article>
+        <article class="card"><div class="num">03</div><h3>تطبيق</h3><p>تنفيذ التعديل بأداة أو سكربت واضح وقابل للمراجعة.</p></article>
+        <article class="card"><div class="num">04</div><h3>تحقق</h3><p>مقارنة النتيجة ومتابعة الاستقرار بعد الاستخدام.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">FAQ</p><h2>أسئلة سريعة</h2></div>
+      <details><summary>هل التحسين مناسب لأي جهاز؟</summary><p>النتيجة بتختلف حسب العتاد وحالة النظام والاستخدام. الهدف هو تحسين الإعدادات والخدمات وتقليل الحمل، مش تحويل أي جهاز لجهاز آخر.</p></details>
+      <details><summary>هل أقدر أرجع عن التعديلات؟</summary><p>الأفضل دائمًا عمل Restore Point أو نسخة احتياطية قبل أي تعديل كبير، ومراجعة كل تغيير قبل تطبيقه.</p></details>
+      <details><summary>فين أتابع الشروحات والأدوات؟</summary><p>على قناة YouTube وسيرفر Discord المرتبطين في الموقع.</p></details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap panel cta">
+      <p class="eyebrow">Connect</p>
+      <h2>تابع الشغل والتحديثات</h2>
+      <p>شروحات، أدوات، وتجارب أداء من YahiaNaderMahmoud على YouTube وDiscord، بالإضافة للموقع العربي التعليمي.</p>
+      <div class="actions center">
+        <a class="btn primary" href="https://www.youtube.com/@yahianadermahmoudtech" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a class="btn" href="https://discord.gg/N3UdcMkabB" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a class="btn" href="https://inquisitive-mochi-11cd99.netlify.app/" target="_blank" rel="noopener noreferrer">الموقع العربي</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> Yahia Nader Mahmoud — YahiaNaderMahmoud</span>
+    <span>Windows Optimization Developer</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+  const themes=[{id:'default',label:'Default theme'},{id:'matrix',label:'Matrix Protocol'},{id:'gold',label:'Gold Protocol'}];
+  let index=Math.max(0,themes.findIndex(t=>t.id===localStorage.getItem('yahianader-theme')));
+  const toast=document.querySelector('#toast');let timer;
+  const apply=(announce=false)=>{const t=themes[index];if(t.id==='default')document.documentElement.removeAttribute('data-theme');else document.documentElement.dataset.theme=t.id;localStorage.setItem('yahianader-theme',t.id);if(announce){toast.textContent=t.label;toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),2200)}};
+  apply();
+  document.querySelector('#themeBtn').addEventListener('click',()=>{index=(index+1)%themes.length;apply(true)});
+  const clock=document.querySelector('#clock'),date=document.querySelector('#date'),status=document.querySelector('#status');
+  const tick=()=>{const now=new Date();clock.textContent=now.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',second:'2-digit'});date.textContent=now.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'});status.textContent=now.getHours()<12?'[SYS]: MORNING_PROTOCOL':now.getHours()<18?'[SYS]: DAY_PROTOCOL':'[SYS]: EVENING_PROTOCOL'};
+  tick();setInterval(tick,1000);
+  document.querySelector('#year').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
